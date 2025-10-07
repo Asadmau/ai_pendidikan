@@ -1,0 +1,8 @@
+# Folder virtual environment
+.venv/
+# File sementara dan cache
+__pycache__/
+*.log
+# File dari editor
+.vscode/
+.idea/
